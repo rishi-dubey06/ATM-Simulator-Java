@@ -1,9 +1,8 @@
 
+import java.awt.*;
+import java.awt.event.*;
 import java.util.*;
 import javax.swing.*;
-import java.awt.*;
-// import com.toedter.calendar.JDateChooser;
-import java.awt.event.*;
 
 // cd "D:\java project\bank.management.system"
 // javac -cp ".;lib/mysql-connector-j-9.1.0.jar" Signup.java Conn.java
